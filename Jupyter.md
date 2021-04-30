@@ -1,0 +1,30 @@
+## Installation
+**Check** if conda is installed
+
+ - `conda --version`
+
+If you get an error, install conda first
+
+**Install** Jupyter
+
+ - `conda install jupyter notebook`
+
+or
+
+ - `conda install -c conda-forge notebook`
+
+**Run** the notebook
+
+ - `jupyter notebook`
+
+**Launching** notebook server and save the `.ipynb`files at the choosen destination
+
+ - `cd <directory_path>`
+
+ - `pwd`
+
+ - `jupyter notebook`
+
+**Install** conda package
+
+ - `conda install nb_conda`
