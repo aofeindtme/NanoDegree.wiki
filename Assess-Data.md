@@ -26,7 +26,7 @@
 
 `sum(df.duplicated())`
 
-`#Check for NaN``
+`#Check for NaN`
 
 `df.info()`
 
