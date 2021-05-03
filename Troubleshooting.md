@@ -3,7 +3,8 @@
 For example if the delimiter is `;`
 > df=pd.read_csv('FILENAME.csv', sep=';')
 
-inplace=True
+ - Is `inplace=True` maybe Necessary?!
 
+## Explore
 % matplotlib inline = %matplotlib inline
  
