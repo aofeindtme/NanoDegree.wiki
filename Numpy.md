@@ -1,0 +1,1 @@
+All columns/rows have the same format
