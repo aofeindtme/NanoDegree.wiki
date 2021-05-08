@@ -34,3 +34,5 @@ or
 [Magic Keywords](https://ipython.readthedocs.io/en/stable/interactive/magics.html)
 
 ![magic-timeit](https://github.com/aofeindtme/NanoDegree/blob/main/magic-timeit.png)
+
+![magic-timeit2](https://github.com/aofeindtme/NanoDegree/blob/main/magic-timeit2.png)
