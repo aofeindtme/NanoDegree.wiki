@@ -28,3 +28,8 @@ or
 **Install** conda package
 
  - `conda install nb_conda`
+
+**Magic Keywords**
+
+[Magic Keywords](https://ipython.readthedocs.io/en/stable/interactive/magics.html)
+
