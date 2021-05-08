@@ -33,3 +33,5 @@ or
 
 [Magic Keywords](https://ipython.readthedocs.io/en/stable/interactive/magics.html)
 
+![](magic-timeit.png)
+
