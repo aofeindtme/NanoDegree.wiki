@@ -1,3 +1,6 @@
+##Links
+[Jupyter/IPython Notebook Quick Start Guide](https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/index.html)
+
 ## Installation
 **Check** if conda is installed
 
